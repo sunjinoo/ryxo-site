@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-default-lang="en" data-title-ar="RYXO - ما الجديد">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RYXO - What is new</title>
+<link rel="stylesheet" href="https://ryxo.surge.sh/assets/css/fonts.css?v=68b41f7c">
+<link rel="stylesheet" href="https://ryxo.surge.sh/assets/css/site.css?v=68b41f7c">
+<style>
+  .shot{width:100%;height:auto;border-radius:12px;border:1px solid rgba(127,127,127,.25);display:block;margin:10px 0 4px}
+  .caption{opacity:.7;font-size:14px;margin:0 0 18px}
+  .rule{height:1px;background:rgba(127,127,127,.25);margin:28px 0}
+  table.facts{border-collapse:collapse;width:100%;margin:12px 0}
+  table.facts th,table.facts td{text-align:start;padding:8px 10px;border-bottom:1px solid rgba(127,127,127,.25);vertical-align:top}
+  .badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;border:1px solid rgba(127,127,127,.35)}
+</style>
+</head>
+<body>
+<main id="main">
+<section class="wrap" style="padding-top:48px">
+
+  <h1><span class="i18n" data-ar="ما الجديد في RYXO">What is new in RYXO</span></h1>
+  <p class="lede" dir="auto"><span class="i18n"
+    data-ar="دي نسخة من الموقع الأصلي، معمولة علشان تشوف الشغل الجديد قبل ما يتحط في مكانه. كل رقم هنا جه من ملف في المشروع، ومفيش حاجة مكتوبة بالتقريب.">This is a copy of the original site, made so the new work can be seen before it goes anywhere. Every number here comes from a file in the project; nothing is estimated.</span></p>
+
+  <div class="rule"></div>
+
+  <h2><span class="i18n" data-ar="مساحة البرمجة: تلوين ومقارنة وتحليل مشروع">The coding workspace: highlight, compare, analyse a folder</span></h2>
+  <p dir="auto"><span class="i18n"
+    data-ar="الصفحة بقت فيها أربع أوضاع تحت المحرر: اسأل، تلوين، مقارنة، مشروع. التلوين بيغطي Java وPython وJavaScript وTypeScript بأرقام أسطر. المقارنة بتتحسب سطر بسطر هنا، وممكن تتصدّر كـ unified diff. تحليل المشروع بيقرا الفولدر اللي تختاره بس، وبيقول كل حد وصله.">The page now has four modes under the editor: Ask, Highlight, Compare and Project. Highlighting covers Java, Python, JavaScript and TypeScript with line numbers. The comparison is computed line by line here and can be exported as a unified diff. The folder analysis reads only the folder you pick and reports every limit it reached.</span></p>
+  <p dir="auto"><span class="i18n"
+    data-ar="ولا واحدة من التلاتة بتشغّل كود، ولا واحدة منها بتكلّم موديل. الصفحة نفسها بتقول كده.">None of the three runs code, and none of them talks to a model. The page itself says so.</span></p>
+
+  <img class="shot" src="https://ryxo.surge.sh/assets/img/ai/card-en.webp" alt="RYXO AI" style="display:none">
+  <img class="shot" src="highlight.png" alt="The coding workspace in Highlight mode: Java with line numbers and coloured keywords, strings and comments">
+  <p class="caption"><span class="i18n" data-ar="وضع التلوين: الكود فوق، والعارض تحت بأرقام الأسطر.">Highlight mode: the code above, the coloured viewer with line numbers below.</span></p>
+
+  <img class="shot" src="compare.png" alt="The coding workspace in Compare mode: two versions of a Java class and the computed differences">
+  <p class="caption"><span class="i18n" data-ar="وضع المقارنة: نسختين من نفس الكلاس، والفروق محسوبة ومعلّمة.">Compare mode: two versions of the same class, with the differences computed and marked.</span></p>
+
+  <div class="rule"></div>
+
+  <h2><span class="i18n" data-ar="الـ register، بأرقامه الحقيقية">The register, with its real numbers</span></h2>
+  <p dir="auto"><span class="i18n"
+    data-ar="كل ميزة في RYXO AI مسجّلة في docs/register/features.json، والملف ده هو اللي بيولّد جدول الميزات. الأرقام دي متولّدة من السجلات نفسها، والفحص بيفشل لو الجدول اختلف عنها.">Every RYXO AI feature is recorded in docs/register/features.json, and that file generates the feature table. These numbers are computed from the records themselves, and the check fails if the table disagrees.</span></p>
+  <table class="facts">
+    <tr><th><span class="i18n" data-ar="الحالة">Status</span></th><th><span class="i18n" data-ar="العدد">Count</span></th></tr>
+    <tr><td><span class="i18n" data-ar="متحققة بالكامل">Verified complete</span></td><td>51</td></tr>
+    <tr><td><span class="i18n" data-ar="متنفذة ومش متحققة بالكامل">Implemented, not fully verified</span></td><td>3</td></tr>
+    <tr><td><span class="i18n" data-ar="متنفذة جزئيًا">Partially implemented</span></td><td>1</td></tr>
+    <tr><td><span class="i18n" data-ar="لسه مش متنفذة">Not implemented</span></td><td>7</td></tr>
+  </table>
+  <p class="caption" dir="auto"><span class="i18n"
+    data-ar="متحققة يعني فيه فحص أو صورة مسجّلة بترجع تفشل لو الميزة بطلت تشتغل. الرقم الأخير ناقص واحد لأنه بقى متنفذ ومش متحقق بالكامل.">Verified means a test or a captured run exists that would fail if the feature stopped working. The last number went down by one because one item moved out of it.</span></p>
+
+  <div class="rule"></div>
+
+  <h2><span class="i18n" data-ar="اللي لسه ناقص، بصراحة">What is still missing, plainly</span></h2>
+  <table class="facts">
+    <tr><th><span class="i18n" data-ar="الحاجة">Item</span></th><th><span class="i18n" data-ar="الحالة">State</span></th></tr>
+    <tr><td><span class="i18n" data-ar="فهم الصور">Image understanding</span></td><td><span class="badge"><span class="i18n" data-ar="محتاج موديل رؤية">needs a vision model</span></span></td></tr>
+    <tr><td><span class="i18n" data-ar="أدوات صوت للملفات">Audio file tools</span></td><td><span class="badge"><span class="i18n" data-ar="المحرك موجود، الكود لسه">engine present, code not written</span></span></td></tr>
+    <tr><td><span class="i18n" data-ar="الربط بين Desktop وAI">The Desktop and AI link</span></td><td><span class="badge"><span class="i18n" data-ar="عمره ما اشتغل">has never passed its proof</span></span></td></tr>
+  </table>
+  <p dir="auto"><span class="i18n"
+    data-ar="الربط: فحص ويندوز اللي اسمه pair-proof فشل في خمس تشغيلات يوم 14 ديسمبر عند نفس الخطوة. السكربت بيستنى RYXO AI يفتح بورت محلي، ومفيش في كود الـ AI حاجة بتفتح البورت ده، فالتطبيقين معندهمش طرف يتوصلوا بيه.">The link: the Windows pair-proof failed in five runs on 14 December at the same step. The script waits for RYXO AI to open a local port, and nothing in the AI's code opens one, so the two apps have no side to connect on.</span></p>
+
+  <div class="rule"></div>
+  <p class="caption"><span class="i18n" data-ar="النسخة الأصلية: ryxo.surge.sh. دي نسخة للمراجعة، والصور والأصول محمّلة من الموقع الأصلي نفسه.">The original: ryxo.surge.sh. This is a review copy; the pictures and assets load from the original site itself.</span></p>
+</section>
+</main>
+<script>
+(function(){
+  var lang = (document.documentElement.getAttribute('lang')||'en').slice(0,2);
+  if (lang !== 'ar') return;
+  document.documentElement.setAttribute('dir','rtl');
+  var spans = document.querySelectorAll('.i18n');
+  for (var i=0;i<spans.length;i++){
+    var ar = spans[i].getAttribute('data-ar');
+    if (ar) spans[i].textContent = ar;
+  }
+})();
+</script>
+</body>
+</html>

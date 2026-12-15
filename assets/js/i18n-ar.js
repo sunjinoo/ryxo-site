@@ -1,4 +1,5 @@
 window.DSX_AR = {
+"Every thumbnail here is a capture of the app's own desktop with that theme applied.": "كل صورة مصغّرة هنا لقطة من سطح مكتب التطبيق نفسه بعد تطبيق الثيم.",
 "Themes, one editor": "الثيمات، ومحرّر واحد",
 "Ryxo is not signed by a recognised publisher.": "Ryxo غير موقّع من ناشر معترف به.",
 "File": "الملف",

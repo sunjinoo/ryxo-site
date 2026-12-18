@@ -1142,7 +1142,7 @@
         bar.id = "reviewSuperseded";
         bar.setAttribute("role", "note");
         bar.style.cssText = "position:relative;z-index:9999;background:#111;color:#fff;font:14px/1.6 system-ui,sans-serif;padding:10px 18px;text-align:center;border-bottom:1px solid #333";
-        bar.innerHTML = 'This is the December 15 review copy and it is not the live site. The current site is <a href="https://sunjinoo.github.io/ryxo/" style="color:#8ab4f8">https://sunjinoo.github.io/ryxo/</a>. The captures here cover themes 1 to 250 only.<br><span dir="rtl" lang="ar">هذه نسخة المراجعة من 15 ديسمبر ولم تعد الموقع الحالي. الموقع الحالي هو https://sunjinoo.github.io/ryxo/ واللقطات هنا تغطي الثيمات 1 إلى 250 فقط.</span>';
+        bar.innerHTML = '<span dir="ltr" style="display:inline-block;text-align:left">This is the December 15 review copy and it is not the live site. The current site is <a href="https://sunjinoo.github.io/ryxo/" style="color:#8ab4f8">https://sunjinoo.github.io/ryxo/</a>. The captures here cover themes 1 to 250 only.</span><br><span dir="rtl" lang="ar" style="display:inline-block;text-align:right">هذه نسخة المراجعة من 15 ديسمبر ولم تعد الموقع الحالي. الموقع الحالي هو https://sunjinoo.github.io/ryxo/ واللقطات هنا تغطي الثيمات 1 إلى 250 فقط.</span>';
         document.body.insertBefore(bar, document.body.firstChild);
     }
     if (document.readyState === "loading") {

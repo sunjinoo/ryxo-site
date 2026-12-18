@@ -621,6 +621,9 @@
         return (window.__DSX_ROOT || "") + "assets/img/themes/builtin/" + id + ".png";
     }
     function catalogShot(n) {
+        // Captures are published only for the themes both catalogues agree on; above that the panel shows
+        // the name and the facts with no picture, rather than a picture of something else.
+        if (Number(n) > 250) return "";
         var s = String(n);
         if (s.length < 2) s = "0" + s;
         return (window.__DSX_ROOT || "") + "assets/img/themes/view/" + s + ".png";

@@ -361,13 +361,8 @@
             } catch (e) {}
         }
         try {
-            var path = location.pathname;
-            var arUrl = /-ar\.html$/.test(path);
-            if (lang === "ar" && !arUrl && /\.html$/.test(path)) {
-                history.replaceState(null, "", path.replace(/\.html$/, "-ar.html") + location.search + location.hash);
-            } else if (lang !== "ar" && arUrl) {
-                history.replaceState(null, "", path.replace(/-ar\.html$/, ".html") + location.search + location.hash);
-            }
+            // This review vintage ships no -ar.html twins, so the address bar stays on the page
+            // that actually exists. Language switching still happens in place on this page.
         } catch (e) {}
         document.dispatchEvent(new CustomEvent("dsx:lang", {
             detail: {
@@ -1138,4 +1133,21 @@
             fallback(value, done);
         }
     });
+})();
+
+(function () {
+    function showSupersededNotice() {
+        if (!document.body || document.getElementById("reviewSuperseded")) return;
+        var bar = document.createElement("div");
+        bar.id = "reviewSuperseded";
+        bar.setAttribute("role", "note");
+        bar.style.cssText = "position:relative;z-index:9999;background:#111;color:#fff;font:14px/1.6 system-ui,sans-serif;padding:10px 18px;text-align:center;border-bottom:1px solid #333";
+        bar.innerHTML = 'This is the December 15 review copy and it is not the live site. The current site is <a href="https://sunjinoo.github.io/ryxo/" style="color:#8ab4f8">https://sunjinoo.github.io/ryxo/</a>. The captures here cover themes 1 to 250 only.<br><span dir="rtl" lang="ar">هذه نسخة المراجعة من 15 ديسمبر ولم تعد الموقع الحالي. الموقع الحالي هو https://sunjinoo.github.io/ryxo/ واللقطات هنا تغطي الثيمات 1 إلى 250 فقط.</span>';
+        document.body.insertBefore(bar, document.body.firstChild);
+    }
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", showSupersededNotice);
+    } else {
+        showSupersededNotice();
+    }
 })();
